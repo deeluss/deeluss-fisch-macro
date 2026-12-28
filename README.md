@@ -58,8 +58,38 @@ The macro opens on its Setup guide.
 
 - It looks at the screen and presses keys and mouse buttons. It does not touch the game's files or memory.
 - It never asks for your Roblox password or cookie.
-- Windows may warn you because the file isn't signed. That is a warning about an unknown publisher, not a virus found.
-- Check that you have the real file. This is the SHA-256 of v5.2:
+- It only goes online for Discord alerts, and only if you set them up.
+
+**What virus scanners say about v5.2** (December 27, 2026)
+
+| Scanner | Result |
+|---|---|
+| [VirusTotal](https://www.virustotal.com/gui/file/fe29d8b3337383ee52e10b3aa019da9b8645e11df71572db51fa78660d3ba6d1) | 4 of 68 flag it: Microsoft, Bkav Pro, DeepInstinct and SecureAge |
+| [Jotti](https://virusscan.jotti.org/en-US/filescanjob/76g132ta9m) | 0 of 13 found anything |
+| [Kaspersky](https://opentip.kaspersky.com/FE29D8B3337383EE52E10B3AA019DA9B8645E11DF71572DB51FA78660D3BA6D1/) | Clean, 0 suspicious activities |
+
+### Why does VirusTotal flag it?
+
+We believe these four are false alarms. None of them names something bad that the macro does. They react to how the file looks:
+
+| What a scanner sees | Why the macro is like that |
+|---|---|
+| **One .exe that unpacks itself** into a temporary folder when it starts | It's written in Python and packed with PyInstaller, so you don't have to install anything. That is [how PyInstaller works](https://pyinstaller.org/en/stable/operating-mode.html). Bad programs are packed with it too, so [false alarms are a known problem](https://github.com/pyinstaller/pyinstaller/blob/develop/.github/ISSUE_TEMPLATE/antivirus.md) |
+| **No signature** | A certificate costs money, and this macro is free |
+| **It watches the screen** | It has to see the reel, the SHAKE button and the parry |
+| **It presses keys and mouse buttons, and notices F6** | That is how it fishes, and how you start and pause it |
+| **It can send messages to Discord** | Only the optional alerts, and only if you set them up |
+| **A new file that hardly anyone has** | v5.2 was just released |
+
+Microsoft's name for it is `Trojan:Win32/Wacatac.B!ml`. The "ml" stands for machine learning: a computer model guessed that the file looks like a trojan. It isn't a match with a known virus.
+
+**What we checked:** we took the finished .exe apart and compared every piece. All of it is our own code or the official, unchanged Python and PyInstaller files. Nothing else is in there.
+
+**What that means for you:** no scanner can prove that a program is safe, so look at the reports yourself. Windows may block the file. Never turn off your antivirus for it. If you're not sure, don't run it.
+
+### Check that you have the real file
+
+This is the SHA-256 of v5.2:
 
 ```
 fe29d8b3337383ee52e10b3aa019da9b8645e11df71572db51fa78660d3ba6d1
