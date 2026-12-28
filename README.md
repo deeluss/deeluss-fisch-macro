@@ -70,7 +70,7 @@ The macro opens on its Setup guide.
 
 ### Why does VirusTotal flag it?
 
-We believe these four are false alarms. None of them names something bad that the macro does. They react to how the file looks:
+We believe these four are false alarms. None of them names something bad that the macro does. Most likely they react to how the file looks and what a macro has to do:
 
 | What a scanner sees | Why the macro is like that |
 |---|---|
