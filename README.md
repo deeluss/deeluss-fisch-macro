@@ -2,7 +2,7 @@
 
 <img src="pictures/banner.png" alt="deeluss fisch macro v5.2, free, for every rod" width="100%">
 
-<br><br>
+<br>
 
 <a href="https://github.com/deeluss/deeluss-fisch-macro/releases/latest"><img src="https://img.shields.io/github/v/release/deeluss/deeluss-fisch-macro?style=for-the-badge&label=version&labelColor=121214&color=e0e0e4" alt="Newest version"></a>
 <a href="https://github.com/deeluss/deeluss-fisch-macro/releases"><img src="https://img.shields.io/github/downloads/deeluss/deeluss-fisch-macro/total?style=for-the-badge&label=downloads&labelColor=121214&color=e0e0e4" alt="Downloads"></a>
@@ -19,7 +19,7 @@
 
 ## What it does
 
-| | |
+| Feature | What you get |
 |---|---|
 | **Every rod** | Reads the rod's name from your hotbar, or you pick it from the list |
 | **Rod minigames** | Plays them for you, like the Oppressor's right click parry |
