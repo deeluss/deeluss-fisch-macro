@@ -8,10 +8,11 @@
 <a href="https://github.com/deeluss/deeluss-fisch-macro/releases"><img src="https://img.shields.io/github/downloads/deeluss/deeluss-fisch-macro/total?style=for-the-badge&label=downloads&labelColor=121214&color=e0e0e4" alt="Downloads"></a>
 <img src="https://img.shields.io/badge/windows-10%20and%2011-e0e0e4?style=for-the-badge&labelColor=121214" alt="Windows 10 and 11">
 <img src="https://img.shields.io/badge/price-free-e0e0e4?style=for-the-badge&labelColor=121214" alt="Free">
+<a href="https://discord.gg/rhvtU9v3BW"><img src="https://img.shields.io/badge/discord-join-e0e0e4?style=for-the-badge&logo=discord&logoColor=white&labelColor=121214" alt="Join the Discord"></a>
 
 ### It casts, shakes, reels, parries and switches bait. You press F6.
 
-**[Download](https://github.com/deeluss/deeluss-fisch-macro/releases/latest)** &nbsp;┃&nbsp; **[First start](#first-start)** &nbsp;┃&nbsp; **[Pictures](#pictures)** &nbsp;┃&nbsp; **[Is it safe?](#is-it-safe)** &nbsp;┃&nbsp; **[Questions](#questions)**
+**[Download](https://github.com/deeluss/deeluss-fisch-macro/releases/latest)** &nbsp;┃&nbsp; **[First start](#first-start)** &nbsp;┃&nbsp; **[Pictures](#pictures)** &nbsp;┃&nbsp; **[Is it safe?](#is-it-safe)** &nbsp;┃&nbsp; **[Questions](#questions)** &nbsp;┃&nbsp; **[Discord](https://discord.gg/rhvtU9v3BW)**
 
 </div>
 
@@ -130,5 +131,14 @@ Macros may break the rules of Roblox or Fisch, and nobody can promise you that n
 ---
 
 <div align="center">
+
+### Need help?
+
+If you encounter an error or have more questions, **[join the Discord](https://discord.gg/rhvtU9v3BW)**.
+
+<a href="https://discord.gg/rhvtU9v3BW"><img src="https://img.shields.io/badge/join%20the%20discord-e0e0e4?style=for-the-badge&logo=discord&logoColor=121214" alt="Join the Discord"></a>
+
+<br>
+
 <sub>Made by fans. Not affiliated with Roblox or Fisch.</sub>
 </div>
