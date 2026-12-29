@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="pictures/banner.png" alt="deeluss fisch macro v5.2, free, for every rod" width="100%">
+<img src="pictures/banner.png" alt="deeluss fisch macro v5.3, free, for every rod" width="100%">
 
 <br>
 
@@ -61,7 +61,7 @@ The macro opens on its Setup guide.
 - It never asks for your Roblox password or cookie.
 - It only goes online for Discord alerts, and only if you set them up.
 
-**What virus scanners say about v5.2** (December 27, 2026)
+**What virus scanners say about v5.2** (December 27, 2026). v5.3 is new, and its own results follow here soon.
 
 | Scanner | Result |
 |---|---|
@@ -80,7 +80,7 @@ We believe these four are false alarms. None of them names something bad that th
 | **It watches the screen** | It has to see the reel, the SHAKE button and the parry |
 | **It presses keys and mouse buttons, and notices F6** | That is how it fishes, and how you start and pause it |
 | **It can send messages to Discord** | Only the optional alerts, and only if you set them up |
-| **A new file that hardly anyone has** | v5.2 was just released |
+| **A new file that hardly anyone has** | v5.3 was just released |
 
 Microsoft's name for it is `Trojan:Win32/Wacatac.B!ml`. The "ml" stands for machine learning: a computer model guessed that the file looks like a trojan. It isn't a match with a known virus.
 
@@ -90,16 +90,16 @@ Microsoft's name for it is `Trojan:Win32/Wacatac.B!ml`. The "ml" stands for mach
 
 ### Check that you have the real file
 
-This is the SHA-256 of v5.2:
+This is the SHA-256 of v5.3:
 
 ```
-fe29d8b3337383ee52e10b3aa019da9b8645e11df71572db51fa78660d3ba6d1
+84a2556ac649a6db3edf25503b2e55727dbc7ed5e61c15ef6684db721ef6bca7
 ```
 
 To see the SHA-256 of your copy, open PowerShell in your Downloads folder and run:
 
 ```powershell
-Get-FileHash .\deeluss-fisch-macro-v5.2.exe
+Get-FileHash .\deeluss-fisch-macro-v5.3.exe
 ```
 
 ## Questions
@@ -113,7 +113,7 @@ No. Roblox must be in front, because the macro looks at the screen and uses your
 <details>
 <summary><b>Was it tested with every rod?</b></summary>
 <br>
-Fishing was tested in the real game with the Oppressor. Other rods were tested in a simulation, so tell us if yours acts up.
+These were tested in the real game: Oppressor, Flimsy Rod, Evil Pitchfork, Rod of the Depths, Rainbow Cluster Rod, Luminescent Oath and Cerulean Fang Rod. Other rods were tested in a simulation, so tell us if yours acts up. The Noiseform got a fix in v5.3 that nobody has tried with the real rod yet.
 </details>
 
 <details>
