@@ -61,7 +61,9 @@ The macro opens on its Setup guide.
 - It never asks for your Roblox password or cookie.
 - It only goes online for Discord alerts, and only if you set them up.
 
-**What virus scanners say about v5.2** (December 27, 2026). v5.3 is new, and its own results follow here soon.
+**What virus scanners say about v5.2** (December 27, 2026)
+
+We didn't scan v5.3 again. It only changes the macro's own code, everything else in the file is the same. You can scan it yourself on any of these sites.
 
 | Scanner | Result |
 |---|---|
